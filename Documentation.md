@@ -25,17 +25,19 @@ These files need to be exported and stored on the PC or Mac. Each mobile OS and 
 
 Now you can run the application.
 
-# Using the application (GNU/Linux, MacOS)
+# Running the application (GNU/Linux, MacOS)
 ## GUI mode
 1. Open a terminal and navigate to the root folder.
 2. Execute the command `$ ./phone_contacts_report`.
 
+![GUI main window](https://github.com/zerosk8/phone-contacts-sms-report/blob/master/documentation/images/gui_main.png)
+
 ## Console mode
 1. Open a terminal and navigate to the root folder.
 2. Execute the command `$ ./phone_contacts_report` and specify:
-* `-c` (`--contacts`) option, with the contacts file path.
-* `-s` (`--sms`) option, with the SMS file path.
-* `-o` (`--output`) option, with a folder path, to generate the report files in this folder.
+* `-c` (`--contacts`) option with the contacts file path.
+* `-s` (`--sms`) option with the SMS file path.
+* `-o` (`--output`) option with a folder path, to generate the report files in this folder.
 
 Examples:
 - `./phone_contacts_report -c ./TestFiles/short_example_contacts_file.vcf -s ./TestFiles/short_example_sms_file.xml -o /home/user/Desktop/`. 
